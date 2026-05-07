@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow: Minimalist Task Manager",
+  "description": "A clean, efficient CRUD task management application built with React, Tailwind, and Framer Motion for a seamless workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
